@@ -55,9 +55,9 @@ class script(object):
 
     ABOUT_TXT = """<b>╭────[ ᴍʏ ᴅᴇᴛᴀɪʟs ]────⍟
 ├⍟ Mʏ Nᴀᴍᴇ : <a href=https://t.me/{}>{}</a>
-├⍟ Dᴇᴠᴇʟᴏᴘᴇʀ : <a href={}>ᴏᴡɴᴇʀ</a> 
+├⍟ Dᴇᴠᴇʟᴏᴘᴇʀ : <a href={}>ᴘᴀᴋʜɪʀ ʙᴏᴛ</a> 
 ├⍟ Lɪʙʀᴀʀʏ : <a href='https://docs.pyrogram.org/'>ᴘʏʀᴏɢʀᴀᴍ</a>
-├⍟ Lᴀɴɢᴜᴀɢᴇ : <a href='https://www.python.org/download/releases/3.0/'>ᴘʏᴛʜᴏɴ 𝟹</a> 
+├⍟ Lᴀɴɢᴜᴀɢᴇ : <a href='https://www.python.org/download/releases/3.0/'>ᴋᴏɴᴅᴀᴄʜɪʟᴜᴠᴀ 𝟹</a> 
 ├⍟ Dᴀᴛᴀʙᴀsᴇ : <a href='https://www.mongodb.com/'>ᴍᴏɴɢᴏ ᴅʙ</a> 
 ├⍟ Bᴏᴛ Sᴇʀᴠᴇʀ : <a href='https://heroku.com/'>ʜᴇʀᴏᴋᴜ</a> 
 ├⍟ Bᴜɪʟᴅ Sᴛᴀᴛᴜs : ᴠ1.5 [ ꜱᴛᴀʙʟᴇ ]
@@ -288,15 +288,14 @@ Nᴀᴍᴇ : {}
 
 Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
     
-    CAPTION = """<b>📂Fɪʟᴇɴᴀᴍᴇ : @Pakhirrobot - {file_caption} -  (☝◞‸◟)☞ [ 𝙿𝙰𝙺𝙷𝙸𝚁 𝙱𝙾𝚃 ]Join :@pakhirrobot Esub.mkv</b>
-<b><blockquote>Audio :- Telugu + Multi Audio</blockquote></b>
+    CAPTION = """<b>📂Fɪʟᴇɴᴀᴍᴇ : @Pakhirrobot - {file_caption}</b>
 <b><blockquote> Size :- {file_size}</blockquote></b>
-<b>𝖩𝗈𝗂𝗇 ➥ 「<a href="https://t.me/pakhirrobot">ᴘᴀᴋʜɪʀ ʙᴏᴛ</a>」</b>"""
+<b>𝖩𝗈𝗂𝗇 ➥ <a href="https://t.me/pakhirrobot">PAKHIR BOT</a></b>"""
     
     MOVIE_UPDATE_NOTIFY_TXT = """
 <b><a href={poster_url}>📥</a><a href={imdb_url}>New {tag} Added</a></b>
 
-<blockquote>✨ ᴛɪᴛʟᴇ : <code>{filename} {year}</code>
+<blockquote>✨ ᴛɪᴛʟᴇ : <b><code>{filename} {year}</code><b>
 
 🎭 ɢᴇɴʀᴇs : <b>{genres}</b>
 📺 ᴏᴛᴛ        : <b>{ott}</b>
@@ -305,7 +304,6 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 🔥 ʀᴀᴛɪɴɢ   : <b>{rating}</b>
 {episodes}
 </blockquote>
-
 🔍 <b>Sᴇᴀʀᴄʜ →</b> {search_link}
 """
 
@@ -314,7 +312,7 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 
 ʀᴀᴛɪɴɢ : <a href={url}/ratings>{rating}</a>
 ɢᴇɴʀᴇ : {genres}
-ᴀᴜᴅɪᴏ : {languages}
+orginal ᴀᴜᴅɪᴏ : {languages}
 
 sʜᴏᴡɴ ɪɴ : {remaining_seconds} <i>sᴇᴄ</i>⚡️
 <b>ʀᴇǫ ʙʏ : {message.from_user.mention}
