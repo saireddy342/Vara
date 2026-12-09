@@ -154,7 +154,7 @@ Nᴀᴍᴇ - {}
     CUDNT_FND = SPELLING_ERROR_TXT = """<b>‼️ ʜᴇʟʟᴏ ɢᴜʀᴜ ꜱᴘᴇʟʟɪɴɢ ᴍɪꜱᴛᴀᴋᴇ ʙʀᴏ!</b>  
 <b>😊 ɴᴏ ᴡᴏʀʀɪᴇꜱ — ᴄʜᴏᴏꜱᴇ ᴛʜᴇ ᴄᴏʀʀᴇᴄᴛ ᴏɴᴇ ʙᴇʟᴏᴡ 👇</b>
 
-<blockquote>🧐✨ ᴏᴏᴘꜱ! ɪ ᴄᴏᴜʟᴅɴ'ᴛ ꜰɪɴᴅ ᴀ ᴘᴇʀꜰᴇᴄᴛ ᴍᴀᴛᴄʜ.💡 ʙᴜᴛ ᴅɪᴅ ʏᴏᴜ ᴍᴇᴀɴ ᴀɴʏ ᴏꜰ ᴛʜᴇꜱᴇ ᴄɪɴᴇᴍᴀᴛɪᴄ ʙʟᴏᴄᴋʙᴜꜱᴛᴇʀꜱ ? 🎬</blockquote>"""
+<b><blockquote>🧐✨ ᴏᴏᴘꜱ! ɪ ᴄᴏᴜʟᴅɴ'ᴛ ꜰɪɴᴅ ᴀ ᴘᴇʀꜰᴇᴄᴛ ᴍᴀᴛᴄʜ.💡 ʙᴜᴛ ᴅɪᴅ ʏᴏᴜ ᴍᴇᴀɴ ᴀɴʏ ᴏꜰ ᴛʜᴇꜱᴇ ᴄɪɴᴇᴍᴀᴛɪᴄ ʙʟᴏᴄᴋʙᴜꜱᴛᴇʀꜱ ? 🎬</blockquote></b>"""
 
 
     DEL_MSG = """⚠️ ᴛʜɪꜱ ᴍᴏᴠɪᴇ ꜰɪʟᴇ/ᴠɪᴅᴇᴏ ᴡɪʟʟ ʙᴇ ᴅᴇʟᴇᴛᴇᴅ ɪɴ <b><u><code>{}</code></u></b>
@@ -309,7 +309,7 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 """
 
 
-    IMDB_TEMPLATE_TXT = """<b>{title} (<a href=/releaseinfo>{year}</b>
+    IMDB_TEMPLATE_TXT = """<b>{title} (<a href=/releaseinfo>{year})</b>
 
 <b>ʀᴀᴛɪɴɢ : <a href={url}/ratings>{rating}</a>
 ɢᴇɴʀᴇ : {genres}
