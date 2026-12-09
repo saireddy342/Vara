@@ -76,9 +76,9 @@ AUTH_USERS = (auth_users + ADMINS) if auth_users else []
 PREMIUM_USER = [int(user) if id_pattern.search(user) else user for user in environ.get('PREMIUM_USER', '').split()]
 
 # Social & Community Links
-GRP_LNK = environ.get('GRP_LNK', 'https://t.me/dreamxbotz')
-OWNER_LNK = environ.get('OWNER_LNK', 'https://t.me/dreamxbotz')
-UPDATE_CHNL_LNK = environ.get('UPDATE_CHNL_LNK', 'https://t.me/dreamxbotz')
+GRP_LNK = environ.get('GRP_LNK', 'https://t.me/pakhirrobot')
+OWNER_LNK = environ.get('OWNER_LNK', 'https://t.me/PakhirAdminbot?direct')
+UPDATE_CHNL_LNK = environ.get('UPDATE_CHNL_LNK', 'https://t.me/pakhirrobot')
 
 
 # ==============================================================================
@@ -173,7 +173,8 @@ BAD_WORDS = {
     "PrivateMovieZ", "toonworld4all", "themoviesboss", "1tamilmv",
     "tamilblasters", "1tamilblasters", "skymovieshd", "extraflix",
     "hdm2", "moviesmod", "hdhub4u", "mkvcinemas", "primefix",
-    "join", "www", "villa", "tg", "original"
+    "join", "www", "villa", "tg", "original", "toonflex", "mj", "link", 
+    "files", "4u", "2u", "movies", "teluguflixx", "tollynexus" 
 }
 
 
@@ -201,9 +202,9 @@ LOG_VR_CHANNEL = int(environ.get('LOG_VR_CHANNEL', '-100'))
 VERIFY_IMG = environ.get("VERIFY_IMG", "https://telegra.ph/file/9ecc5d6e4df5b83424896.jpg")
 
 # Tutorial Links
-TUTORIAL = environ.get("TUTORIAL", "https://t.me/dreamxbotz")
-TUTORIAL_2 = environ.get("TUTORIAL_2", "https://t.me/dreamxbotz")
-TUTORIAL_3 = environ.get("TUTORIAL_3", "https://t.me/dreamxbotz")
+TUTORIAL = environ.get("TUTORIAL", "https://t.me/pakhirrobot")
+TUTORIAL_2 = environ.get("TUTORIAL_2", "https://t.me/pakhirrobot")
+TUTORIAL_3 = environ.get("TUTORIAL_3", "https://t.me/pakhirrobot")
 
 # Primary Shortener
 SHORTENER_WEBSITE = environ.get("SHORTENER_WEBSITE", "")
@@ -225,16 +226,16 @@ THREE_VERIFY_GAP = int(environ.get('THREE_VERIFY_GAP', "54000"))   # 15 hours
 # ==============================================================================
 # 8. PREMIUM PLANS & PAYMENT CONFIGURATION
 # ==============================================================================
-QR_CODE = environ.get('QR_CODE', 'https://graph.org/file/e419f801841c2ee3db0fc.jpg')
+QR_CODE = environ.get('QR_CODE', 'https://t.me/PakhirAdminbot?direct')
 OWNER_UPI_ID = environ.get('OWNER_UPI_ID', 'ɴᴏ ᴀᴠᴀɪʟᴀʙʟᴇ ʀɪɢʜᴛ ɴᴏᴡ')
 
 # Stars / Premium Pricing Structure {Amount: "Duration"}
 STAR_PREMIUM_PLANS = {
     10: "7day",
-    20: "15day",
-    40: "1month",
-    55: "45day",
-    75: "60day",
+    30: "15day",
+    50: "1month",
+    65: "45day",
+    90: "60day",
 }
 
 
